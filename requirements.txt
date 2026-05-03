@@ -1,0 +1,5 @@
+# Spark 3.5.x / Scala 2.12 — align with spark-sql-kafka & Cassandra connector in streaming app.
+pyspark==3.5.1
+kafka-python>=2.0.2
+cassandra-driver>=3.28.0
+pandas>=2.0.0

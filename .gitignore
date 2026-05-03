@@ -1,0 +1,12 @@
+.venv/
+# NTFS alternate data stream marker when copying from Windows
+*Zone.Identifier
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hadoop_home/
+.spark_tmp/
+checkpoints/
+models/als_pipeline/
+*.meta.json
+spark-warehouse/

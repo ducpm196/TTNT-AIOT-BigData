@@ -1,0 +1,7 @@
+{
+  "model_path": "/home/ducpm/projects/Amazon_Musical_Instruments/models/als_pipeline",
+  "rmse_test": 1.2974132948858024,
+  "user_labels_count": 57436,
+  "item_labels_count": 24587,
+  "note": "StringIndexer labels live inside the saved PipelineModel stages."
+}
